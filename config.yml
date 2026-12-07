@@ -60,10 +60,10 @@ collections:
               - { label: "Question", name: question, widget: string }
               - { label: "Réponse", name: reponse, widget: text }
 
-          - { label: "Téléphone", name: telephone, widget: string }
+          - { label: "Téléphone (sert aussi au bouton WhatsApp)", name: telephone, widget: string }
           - { label: "Adresse (rue)", name: adresse, widget: string }
           - { label: "Code postal et ville", name: ville, widget: string }
-          - { label: "Lien Calendly (prise de rendez-vous)", name: calendly, widget: string, required: false, hint: "Exemple : https://calendly.com/votre-nom" }
+          - { label: "Message WhatsApp prêt à envoyer (les clientes le reçoivent déjà écrit)", name: message_whatsapp, widget: text, required: false }
 
           - label: "Informations légales"
             name: legal
