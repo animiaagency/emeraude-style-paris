@@ -1,0 +1,77 @@
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    update: "Modification du site par Joëlle ({{slug}})"
+locale: fr
+site_url: /
+display_url: /
+logo_url: /apple-touch-icon.png
+media_folder: photos
+public_folder: /photos
+
+collections:
+  - name: site
+    label: "Mon site"
+    editor:
+      preview: false
+    files:
+      - name: contenu
+        label: "Contenu du site"
+        file: site.json
+        fields:
+          - label: "Mes prestations — Manucures"
+            name: manucures
+            widget: list
+            summary: "{{fields.nom}} — {{fields.prix}} €"
+            fields:
+              - { label: "Nom de la prestation", name: nom, widget: string }
+              - { label: "Prix (en €)", name: prix, widget: number, value_type: int, min: 0 }
+              - { label: "Afficher « à partir de »", name: a_partir_de, widget: boolean, default: false }
+          - label: "Mes prestations — Pédicures & soins"
+            name: pedicures
+            widget: list
+            summary: "{{fields.nom}} — {{fields.prix}} €"
+            fields:
+              - { label: "Nom de la prestation", name: nom, widget: string }
+              - { label: "Prix (en €)", name: prix, widget: number, value_type: int, min: 0 }
+              - { label: "Afficher « à partir de »", name: a_partir_de, widget: boolean, default: false }
+          - { label: "Prix d’un strass (en €)", name: strass, widget: number, value_type: int, min: 0 }
+
+          - { label: "Photo d’accueil (grande arche)", name: photo_accueil, widget: image }
+          - label: "Portfolio (mes créations)"
+            name: portfolio
+            widget: list
+            summary: "{{fields.legende}}"
+            fields:
+              - { label: "Photo", name: photo, widget: image }
+              - { label: "Légende", name: legende, widget: string }
+          - { label: "Photo du studio (à côté de ma présentation)", name: photo_studio, widget: image }
+
+          - { label: "Phrase d’accueil", name: intro, widget: text }
+          - { label: "Citation", name: citation, widget: text }
+          - { label: "Ma présentation", name: presentation, widget: text }
+
+          - label: "Questions fréquentes"
+            name: faq
+            widget: list
+            summary: "{{fields.question}}"
+            fields:
+              - { label: "Question", name: question, widget: string }
+              - { label: "Réponse", name: reponse, widget: text }
+
+          - { label: "Téléphone", name: telephone, widget: string }
+          - { label: "Adresse (rue)", name: adresse, widget: string }
+          - { label: "Code postal et ville", name: ville, widget: string }
+          - { label: "Lien Calendly (prise de rendez-vous)", name: calendly, widget: string, required: false, hint: "Exemple : https://calendly.com/votre-nom" }
+
+          - label: "Informations légales"
+            name: legal
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Prénom et nom", name: nom, widget: string, required: false }
+              - { label: "Statut (ex. micro-entreprise)", name: statut, widget: string, required: false }
+              - { label: "Numéro SIRET", name: siret, widget: string, required: false }
+              - { label: "Adresse e-mail", name: email, widget: string, required: false }
+              - { label: "Date de mise à jour", name: date_maj, widget: string, required: false }
