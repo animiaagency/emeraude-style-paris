@@ -1,0 +1,119 @@
+{
+  "telephone": "07 66 30 93 67",
+  "adresse": "16 avenue Gabriel Péri",
+  "ville": "93380 Pierrefitte-sur-Seine",
+  "calendly": "",
+  "intro": "Gel, capsules et nail art sur mesure, posés avec précision dans un studio pensé comme un écrin. Des mains soignées qui tiennent, et qui se remarquent.",
+  "citation": "Une belle pose, c’est celle qu’on oublie dans la journée et qu’on admire le soir.",
+  "presentation": "Passionnée par l’univers des ongles depuis toujours, Joëlle a ouvert son studio à Pierrefitte pour offrir à chaque cliente un vrai moment rien qu’à elle. Minutieuse et à l’écoute, elle aime autant les poses naturelles et élégantes que les nail arts plus audacieux. Ici, on vient pour la tenue… et on revient pour l’accueil.",
+  "photo_accueil": "/ongles-french-fleurs.jpg",
+  "photo_studio": "/studio-joelle.jpg",
+  "portfolio": [
+    {
+      "photo": "/ongles-nude-arabesques.jpg",
+      "legende": "Nail art · arabesques"
+    },
+    {
+      "photo": "/nuancier-couleurs.jpg",
+      "legende": "Le nuancier du studio"
+    },
+    {
+      "photo": "/studio-vernis.jpg",
+      "legende": "Les gels et vernis"
+    }
+  ],
+  "manucures": [
+    {
+      "nom": "Manucure simple",
+      "a_partir_de": false,
+      "prix": 10
+    },
+    {
+      "nom": "Manucure russe",
+      "a_partir_de": false,
+      "prix": 20
+    },
+    {
+      "nom": "Vernis semi-permanent",
+      "a_partir_de": false,
+      "prix": 20
+    },
+    {
+      "nom": "Gainage",
+      "a_partir_de": false,
+      "prix": 20
+    },
+    {
+      "nom": "Remplissage",
+      "a_partir_de": false,
+      "prix": 20
+    },
+    {
+      "nom": "Baby boomer",
+      "a_partir_de": false,
+      "prix": 40
+    },
+    {
+      "nom": "French manucure",
+      "a_partir_de": false,
+      "prix": 40
+    },
+    {
+      "nom": "Capsules + vernis",
+      "a_partir_de": true,
+      "prix": 40
+    },
+    {
+      "nom": "Ongles 3D",
+      "a_partir_de": true,
+      "prix": 40
+    }
+  ],
+  "pedicures": [
+    {
+      "nom": "Pédicure",
+      "a_partir_de": false,
+      "prix": 30
+    },
+    {
+      "nom": "Pédicure + semi-permanent",
+      "a_partir_de": false,
+      "prix": 40
+    },
+    {
+      "nom": "Traitement mains & pieds",
+      "a_partir_de": true,
+      "prix": 20
+    }
+  ],
+  "strass": 1,
+  "faq": [
+    {
+      "question": "Combien de temps tient une pose ?",
+      "reponse": "En général trois à quatre semaines avant le remplissage, selon la pousse de vos ongles et votre quotidien."
+    },
+    {
+      "question": "Est-ce que le gel abîme les ongles ?",
+      "reponse": "Une pose et une dépose bien réalisées respectent l’ongle naturel. Ne retirez jamais votre gel vous-même : c’est là que l’ongle s’abîme."
+    },
+    {
+      "question": "Un ongle casse après la pose, que faire ?",
+      "reponse": "Appelez Joëlle au 07 66 30 93 67 dès que possible : elle vous propose un créneau pour réparer l’ongle."
+    },
+    {
+      "question": "Faut-il verser un acompte ?",
+      "reponse": "Les conditions de réservation vous sont indiquées au moment de prendre rendez-vous. En cas d’empêchement, prévenez Joëlle au plus tôt."
+    },
+    {
+      "question": "Puis-je venir avec une inspiration ?",
+      "reponse": "Bien sûr ! Apportez vos photos préférées, on les adapte ensemble à la forme et à la longueur de vos ongles."
+    }
+  ],
+  "legal": {
+    "nom": "",
+    "statut": "",
+    "siret": "",
+    "email": "",
+    "date_maj": ""
+  }
+}

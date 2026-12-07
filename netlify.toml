@@ -1,0 +1,14 @@
+[[redirects]]
+  from = "/admin"
+  to = "/admin.html"
+  status = 200
+
+[[redirects]]
+  from = "/admin/*"
+  to = "/admin.html"
+  status = 200
+
+[[headers]]
+  for = "/site.json"
+  [headers.values]
+    Cache-Control = "no-cache"
