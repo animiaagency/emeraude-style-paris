@@ -1,27 +1,4 @@
 {
-  "telephone": "07 66 30 93 67",
-  "message_whatsapp": "Bonjour Joëlle, je souhaite réserver une prestation chez Émeraude Style Paris.\nPrestation souhaitée : \nJour et horaire souhaités : \nMerci !",
-  "adresse": "16 avenue Gabriel Péri",
-  "ville": "93380 Pierrefitte-sur-Seine",
-  "intro": "Gel, capsules et nail art sur mesure, posés avec précision dans un studio pensé comme un écrin. Des mains soignées qui tiennent, et qui se remarquent.",
-  "citation": "Une belle pose, c’est celle qu’on oublie dans la journée et qu’on admire le soir.",
-  "presentation": "Passionnée par l’univers des ongles depuis toujours, Joëlle a ouvert son studio à Pierrefitte pour offrir à chaque cliente un vrai moment rien qu’à elle. Minutieuse et à l’écoute, elle aime autant les poses naturelles et élégantes que les nail arts plus audacieux. Ici, on vient pour la tenue… et on revient pour l’accueil.",
-  "photo_accueil": "/ongles-french-fleurs.jpg",
-  "photo_studio": "/studio-joelle.jpg",
-  "portfolio": [
-    {
-      "photo": "/ongles-nude-arabesques.jpg",
-      "legende": "Nail art · arabesques"
-    },
-    {
-      "photo": "/nuancier-couleurs.jpg",
-      "legende": "Le nuancier du studio"
-    },
-    {
-      "photo": "/studio-vernis.jpg",
-      "legende": "Les gels et vernis"
-    }
-  ],
   "manucures": [
     {
       "nom": "Manucure simple",
@@ -87,6 +64,25 @@
     }
   ],
   "strass": 1,
+  "photo_accueil": "/ongles-french-fleurs.jpg",
+  "portfolio": [
+    {
+      "photo": "/ongles-nude-arabesques.jpg",
+      "legende": "Nail art · arabesques"
+    },
+    {
+      "photo": "/photos/img_3764.jpeg",
+      "legende": "Le nuancier du studio"
+    },
+    {
+      "photo": "/studio-vernis.jpg",
+      "legende": "Les gels et vernis"
+    }
+  ],
+  "photo_studio": "/studio-joelle.jpg",
+  "intro": "Gel, capsules et nail art sur mesure, posés avec précision dans un studio pensé comme un écrin. Des mains soignées qui tiennent, et qui se remarquent.",
+  "citation": "Une belle pose, c’est celle qu’on oublie dans la journée et qu’on admire le soir.",
+  "presentation": "Passionnée par l’univers des ongles depuis toujours, Joëlle a ouvert son studio à Pierrefitte pour offrir à chaque cliente un vrai moment rien qu’à elle. Minutieuse et à l’écoute, elle aime autant les poses naturelles et élégantes que les nail arts plus audacieux. Ici, on vient pour la tenue… et on revient pour l’accueil.",
   "faq": [
     {
       "question": "Combien de temps tient une pose ?",
@@ -109,6 +105,10 @@
       "reponse": "Bien sûr ! Apportez vos photos préférées, on les adapte ensemble à la forme et à la longueur de vos ongles."
     }
   ],
+  "telephone": "07 66 30 93 67",
+  "adresse": "16 avenue Gabriel Péri",
+  "ville": "93380 Pierrefitte-sur-Seine",
+  "message_whatsapp": "Bonjour Joëlle, je souhaite réserver une prestation chez Émeraude Style Paris.\nPrestation souhaitée : \nJour et horaire souhaités : \nMerci !",
   "legal": {
     "nom": "",
     "statut": "",
