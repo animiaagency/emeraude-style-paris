@@ -60,6 +60,17 @@ collections:
               - { label: "Question", name: question, widget: string }
               - { label: "Réponse", name: reponse, widget: text }
 
+          - label: "Avis des clientes (ceux que je choisis d’afficher)"
+            name: avis
+            widget: list
+            required: false
+            summary: "{{fields.prenom}} — {{fields.note}}/5"
+            fields:
+              - { label: "Prénom", name: prenom, widget: string }
+              - { label: "Note sur 5", name: note, widget: select, options: ["5", "4", "3", "2", "1"], default: "5" }
+              - { label: "Avis", name: texte, widget: text }
+          - { label: "Lien pour laisser un avis Google (facultatif)", name: lien_avis_google, widget: string, required: false }
+
           - { label: "Téléphone (sert aussi au bouton WhatsApp)", name: telephone, widget: string }
           - { label: "Adresse (rue)", name: adresse, widget: string }
           - { label: "Code postal et ville", name: ville, widget: string }
